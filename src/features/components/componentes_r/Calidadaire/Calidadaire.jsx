@@ -4,15 +4,15 @@ const NIVELES = [
   {
     clave: 'excelente',
     max: 800,
-    etiqueta: 'Excelente',
-    descripcion: 'Aire adecuado.',
+    etiqueta: 'Buena',
+    descripcion: 'Aire limpio.',
     icono: 'pi pi-check-circle',
   },
   {
     clave: 'buena',
-    max: 1200,
-    etiqueta: 'Buena',
-    descripcion: 'Calidad aceptable. Ventilación insuficiente.',
+    max: 1350,
+    etiqueta: 'Insuficiente',
+    descripcion: 'Ventilación insuficiente. Conviene ventilar.',
     icono: 'pi pi-info-circle',
   },
   {
